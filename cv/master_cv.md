@@ -23,7 +23,7 @@ I notice problems in the work around me, define them clearly, and get a simple f
 - Customer-facing sales role in an EE contact centre: finding out what each customer needs and matching it to the right mobile or broadband product
 - Noticed that colleagues were losing track of break time, and that team leaders only saw break data days later, too late for fair and timely feedback
 - Defined the problem, requirements and business rules for BreakPoint, a live break tracker with separate agent and team-leader views, and built it using AI coding tools
-- Built it for myself first; my manager then asked me to build it for the team, and it is being rolled out to our 15-person team (November 2026)
+- Built it for myself first; my manager then asked me to build it for the team, and my 15-person team is now using it (owner confirmed 28 Nov 2026)
 - Tested every business rule by hand before rollout, and designed a pilot comparing break overruns before and after the tool
 - Presented BreakPoint to the team with a short slide deck and walked them through using it
 - Designed for adoption and privacy: a weekly game that rewards staying within break time, user codes instead of names, no free-text fields on break records, and automatic 14-day data retention
