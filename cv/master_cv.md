@@ -78,4 +78,5 @@ Unpaid, project-based work alongside my MSc. Started as Data Analyst Intern (Sep
 - No formal risk, action or issue registers kept, and no Monday.com or Microsoft Project: do not claim them.
 - Has not written user stories or formal acceptance criteria yet: do not claim them until the owner confirms.
 - No experience in property, financial services, pricing analytics at a retailer, or security-cleared work.
-- Based in Newcastle; a move must be stated honestly in any cover letter, never assumed.
+- Based in Newcastle. Owner confirmed (1 Dec 2026) he can genuinely relocate anywhere in the UK and can move to London almost immediately (relatives there). Notice period at EE: two weeks.
+- CV location line: London jobs -> "London (relocating from Newcastle, available with two weeks' notice)". Other cities -> "Newcastle upon Tyne, willing to relocate to <city>". Never a London street address.
