@@ -14615,16 +14615,16 @@
 "recruiter": false,
 "decision": "skipped",
 "decided_at": "",
-"status": "skipped",
+"status": "rejected",
 "cv_file": "",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "",
-"status_updated_at": "2026-11-28T08:23:50+00:00",
+"status_updated_at": "2026-12-03T19:16:37+00:00",
 "last_email": "",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-11-28T08:23:50+00:00"
+"updated_at": "2026-12-03T19:16:37+00:00"
 },
 {
 "id": "gd-1010336907476",
