@@ -1,5 +1,113 @@
 [
 {
+"id": "gd-1010342614413",
+"source": "glassdoor",
+"title": "Process Analyst (6-month fixed-term contract)",
+"company": "Hightown Housing Association",
+"location": "Hemel Hempstead, England",
+"salary": "£46,149 pro rata (Employer provided)",
+"salary_min": 46149,
+"salary_max": 46149,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342614413",
+"easy_apply": false,
+"fit_score": 87,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Process analyst on two system implementations: as-is/to-be mapping, requirements, UAT"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 21,
+"max": 25,
+"note": "All essentials shown; housing systems and Visio not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 15,
+"max": 15,
+"note": "No experience level stated"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Social housing desirable, not required"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 10,
+"max": 10,
+"note": "6-month fixed-term contract ends well before January 2028"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 5,
+"max": 5,
+"note": "6-month FTC"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day; fixed-term"
+}
+],
+"confidence": "high",
+"recommendation": "apply",
+"verdict": "A 6-month process analyst contract on a housing management system and HR system rollout: map as-is processes, design future ways of working, support UAT and train colleagues. It lines up closely with BreakPoint and your GDP Foundation process work, and no experience level is stated. Right to work: fine; a 6-month contract fits easily before January 2028.",
+"match_reasons": [
+"BreakPoint: defined the problem, requirements and business rules, tested every rule and presented the tool to the team",
+"GDP Foundation: process maps and root cause analysis of inefficient processes",
+"Designed for adoption: gamification and walking colleagues through a new tool",
+"KPI dashboards and data used to spot problems"
+],
+"gaps": [
+"Needs a move: check relocation costs against the salary",
+"Short 6-month contract: you'd need the next role lined up by mid-2027",
+"Social housing, housing management or HR system experience is desirable and not on your CV",
+"Visio or other process mapping tool experience is desirable"
+],
+"jd_summary": "Process Analyst, 6-month FTC, Hightown Housing Association, Hemel Hempstead, £46,149 pro rata. Map as-is processes, gather requirements and design future ways of working for a new Housing Management System and HR System; support system testing and UAT, write process maps and training materials, work with suppliers. No experience level stated. Shortlisting on a rolling basis: apply early via Glassdoor 'Apply on employer site'.",
+"jd_full": "Process Analyst | £46,149 pro rata | 6-Month Fixed-Term Contract | Hemel Hempstead\nJoin Hightown during two major transformation programmes: a new Housing Management System and a new HR System.\nWhat you will be doing\n• Mapping and documenting current (as-is) processes, identifying inefficiencies, risks and opportunities\n• Working with stakeholders to understand requirements and design future ways of working\n• Analysing workflows and recommending improvements\n• Supporting system and user acceptance testing\n• Creating process maps, flowcharts and documentation\n• Developing training materials and guiding colleagues on new processes and systems\n• Monitoring implemented changes and recommending improvements\n• Supporting communications, presentations and reports\n• Working with system suppliers and development teams\n• Identifying automation and quick wins\nWhat we are looking for\n• Analyse business problems and develop practical solutions\n• Translate complex requirements into clear documentation, process maps and visual presentations\n• Communicate technical concepts to non-technical audiences\n• Build positive relationships and influence stakeholders\n• Manage multiple priorities with attention to detail\n• Use data to identify trends and support decisions\nIt would be great if you also have\n• Social housing experience\n• Knowledge of housing management systems, HR systems or enterprise software implementations\n• Visio or other process mapping tools\nOffer: 33 days leave pro rata incl. bank holidays, attendance bonus, pension, life assurance, on-site gym.\nShortlisting and interviewing on an ongoing basis; may close early.",
+"sponsor_register": "not_found",
+"sponsor_match": "",
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
 "id": "gd-1010342432315",
 "source": "glassdoor",
 "title": "Planning Analyst - Deployment",
@@ -114,6 +222,461 @@
 "updated_at": "2026-12-03T08:25:48+00:00"
 },
 {
+"id": "gd-1010342590923",
+"source": "glassdoor",
+"title": "Scheme Operations Analyst",
+"company": "Low Carbon Contracts Company",
+"location": "Leeds or Birmingham (2 office days a week)",
+"salary": "£42,000 (Employer provided)",
+"salary_min": 42000,
+"salary_max": 42000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342590923",
+"easy_apply": false,
+"fit_score": 83,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Operations and process improvement analyst: target family"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 21,
+"max": 25,
+"note": "All essentials shown (Excel, reports, stakeholders, formulas); energy policy and CfD knowledge not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 15,
+"max": 15,
+"note": "No level stated; described as a development role (LinkedIn lists it as entry level)"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Energy desirable, not essential"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Low Carbon Contracts Company is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, hybrid"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "apply",
+"verdict": "An entry-level operations analyst role in a government-owned energy scheme body: settlement data analysis, building processes for new schemes, UAT of system changes and continuous improvement. It fits your Excel, modelling, UAT-style testing and process work, and energy knowledge isn't essential. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Excel modelling and financial models (CAPEX, ROI) in MSc projects",
+"BreakPoint: tested business rules before release, which maps to UAT on settlement system changes",
+"GDP Foundation: process analysis and improvement proposals",
+"Power BI dashboards and working SQL (both desirable)"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Energy policy, CfD and Capacity Market knowledge is desirable and not on your CV",
+"Regulatory change delivery is desirable"
+],
+"jd_summary": "Scheme Operations Analyst, Low Carbon Contracts Company (government-owned CfD counterparty), Leeds or Birmingham, 2 office days/week, permanent, c. £42k + up to 10% bonus. Settlement and payment reporting, fraud monitoring, document control, building processes for new schemes, UAT of settlement system changes. Essential: intermediate/advanced Excel, problem solving, clear reports. Energy knowledge desirable. Apply via the LCCC careers page (Glassdoor 'Apply on employer site').",
+"jd_full": "Scheme Operations Analyst (LCCC) | Permanent | 37.5 hrs | c. £42,000 | Leeds (LS1) or Birmingham (B2) | office 2 days a week | flexible patterns e.g. 9-day fortnight\nRole summary: support the Operations Hub on settlement, operational and regulatory activities for LCCC's schemes; analytical work to support delivery and continuous improvement. Tasks include settlement processing, payment issue resolution, fraud monitoring, technical documentation.\nKey Responsibilities\n• Support data analysis linked to LCCC's schemes, e.g. payment reporting\n• Develop and implement operational processes for new schemes\n• Support document control for the Operations Hub\n• Support the Schemes Register\n• Support the annual indexation process\n• Provide input into settlement system changes through UAT sessions\n• Work with DESNZ, Ofgem and other external stakeholders\n• Work with Data Engineering & Analytics to automate processes\nEssential\n• Intermediate/advanced Microsoft Excel\n• Logic and reasoning to identify continuous improvement\n• Proactive problem solving\n• Understand complex concepts and formulas\n• Strong written and verbal communication; reports and presentations\n• Work with multiple external stakeholders\nDesirable\n• Explain technical issues to non-technical audiences\n• UK energy policy; CfD, CM, CCUS or hydrogen business models\n• Knowledge of business processes\n• SQL or Python with a desire to learn\n• Power BI or similar\n• Regulatory driven change\nBenefits: bonus up to 10%, 25 days + bank holidays, up to 8% pension, study support.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Low Carbon Contracts Company",
+"town": "London",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342955964",
+"source": "glassdoor",
+"title": "Packaging Data Analyst",
+"company": "Premier Foods",
+"location": "Carlton, Barnsley (hybrid)",
+"salary": "£34k - £45k (Glassdoor Est.)",
+"salary_min": 34000,
+"salary_max": 45000,
+"posted_age": "18h",
+"first_seen": "2026-12-03",
+"email_date": "2026-12-03T12:52:55Z",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342955964",
+"easy_apply": false,
+"fit_score": 81,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 18,
+"max": 20,
+"note": "Data quality and reporting analyst: target family, plus running a specification system"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 22,
+"max": 25,
+"note": "Excel, dashboards, data validation and quality checks shown; packaging/ESG not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Asks for data management or quality experience; GDP Foundation and freelance work cover it"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 6,
+"max": 10,
+"note": "Food: related to your M&S food work"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Premier Foods is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, hybrid, Barnsley"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted within a day, not Easy Apply"
+}
+],
+"confidence": "high",
+"recommendation": "apply",
+"verdict": "A data quality and reporting role at a licensed sponsor: cleanse and validate packaging data, run the specification system and build weekly and monthly dashboards. It matches your KPI dashboards, data quality checks and Excel work, and they say packaging experience isn't needed. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"GDP Foundation: built KPI dashboards with quality checks for accuracy and consistency",
+"Freelance: set up a client data pipeline, cleaning data from several sources",
+"M&S: co-built a live dashboard tracking food check completion",
+"Excel (pivots, lookups, Power Query) and Power BI"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Advanced Excel and confidence with databases: your SQL is working level only",
+"Packaging, regulatory or ESG reporting experience is an advantage you don't have",
+"Salary not stated (Glassdoor estimate £34-45k)"
+],
+"jd_summary": "Packaging Data Analyst in Premier Foods' R&D Packaging Development team, Carlton (Barnsley), permanent, hybrid. Run the packaging specification system, cleanse and validate packaging data, build weekly/monthly dashboards, support packaging regulation and ESG reporting, automate data collection. Wants advanced Excel, data quality experience and dashboards; packaging background not essential. Apply via Premier Foods careers (Glassdoor 'Apply on employer site').",
+"jd_full": "Packaging Data Analyst (Premier Foods, Carlton, Barnsley; permanent, full time; posted 2 Dec 2026)\nWe're looking for a Packaging Data Analyst to join our R&D Packaging Development team. Combine data analytics, systems management and sustainability, making sure packaging data is accurate, insightful and ready for regulatory requirements and ESG reporting.\nWhat you'll be doing\n• Manage and maintain the packaging specification system, completing specifications accurately and on time for launches\n• Analyse, cleanse and validate packaging data, identifying gaps and working with the business and external partners to improve data quality\n• Create reports and weekly and monthly dashboards\n• Support internal and external reporting on packaging regulations and ESG\n• Help develop automated data collection, tracking and reporting, improving efficiency and data governance\n• Link datasets and improve specification templates, systems and processes\n• Support packaging data audits and packaging simulation tools\n• Build strong relationships across Premier Foods\nWhat we need from you\nYou don't need a packaging background. What matters is that you're great with data, comfortable with systems and databases, and enjoy finding the detail others miss.\n• Advanced Excel skills and confidence with datasets and databases\n• Experience in data management, data quality or a related analytical role\n• Experience creating reports and dashboards from data-based systems\n• Strong data literacy, including collecting and validating data\n• Analytical mindset; spots trends, gaps and inconsistencies\n• Excellent attention to detail and accuracy\n• Strong organisation and communication skills\n• ESG or packaging reporting experience an advantage, not essential\nWhat we offer\n• Competitive salary and bonus; up to 7.5% pension; private medical; hybrid working; sharesave",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Premier Foods",
+"town": "St Albans",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342529935",
+"source": "glassdoor",
+"title": "Procurement Operations Analyst",
+"company": "Costa Coffee",
+"location": "St Albans, England (3 office days)",
+"salary": "£31k - £37k (Glassdoor Est.)",
+"salary_min": 31000,
+"salary_max": 37000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342529935",
+"easy_apply": false,
+"fit_score": 81,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Operations analyst: data, reporting, process improvement, project coordination"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 20,
+"max": 25,
+"note": "Excel, Power BI, reporting, process improvement shown; GEP/Dynamics 365 not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Wants procurement, finance ops or similar business-support experience"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 6,
+"max": 10,
+"note": "Food and drink retail: related to M&S"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Costa Limited is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, St Albans hybrid"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "apply",
+"verdict": "A varied operations analyst role in Costa's procurement team: keep supplier and spend data clean, build Power BI and Excel reports, support procurement systems and coordinate improvement projects. Your dashboards, data cleaning and process work fit, though they'd like procurement or finance operations experience. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Power BI dashboards and Excel reporting for freelance clients",
+"Freelance: cleaned and combined data from several sources into one pipeline",
+"Pricing and cost analysis and market insight for clients",
+"M&S food floor experience: knows food and drink retail operations"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Wants procurement, purchasing or finance operations experience",
+"GEP or Microsoft Dynamics 365 experience is an advantage",
+"Salary not stated (Glassdoor estimate £31-37k)"
+],
+"jd_summary": "Procurement Operations Analyst at Costa Coffee, St Albans support centre (3 days a week in office from Jan 2027), permanent. Own procurement data (supplier, spend, product), build Power BI/Excel dashboards, support GEP and Dynamics 365, coordinate projects, manage the procurement inbox and PO/invoice issues. Wants procurement or finance-ops style experience and strong Excel.",
+"jd_full": "Procurement Operations Analyst, Costa Coffee (St Albans)\nA varied role combining data, systems, reporting, project coordination and day-to-day operational support in Procurement.\nWhat you'll do\n• Own procurement data: supplier, spend and product information accurate and current\n• Create and maintain reports and dashboards in Power BI and Excel\n• Support procurement systems including GEP and Microsoft Dynamics 365\n• Coordinate projects and improvement activity, keeping actions, risks and deadlines visible\n• Manage operational queries: procurement inbox, supplier admin, buying-guide updates, PO or invoice issues\n• Reduce administration and improve processes\nWhat you'll bring\n• Experience in procurement operations, purchasing admin, finance operations or similar business support\n• Strong numerical and analytical skills; accurate reporting\n• Excellent organisation and attention to detail\n• Clear communication; coordinating colleagues across teams\n• Curiosity to question and improve processes\n• Strong Excel; Power BI, GEP, Dynamics 365 or ERP an advantage\nBenefits: share plan, bonus, pension match up to 10%, private medical. Support Centre moving to St Albans in Jan 2027, 3 days a week in office.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Costa Limited",
+"town": "High Wycombe",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_new_entrant",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010343809199",
+"source": "glassdoor",
+"title": "Business Analyst - CRM (12-month fixed-term contract)",
+"company": "Blue Cross",
+"location": "Burford, Oxfordshire (2 office days)",
+"salary": "£39,515 - £42,489 (Employer provided)",
+"salary_min": 39515,
+"salary_max": 42489,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343809199",
+"easy_apply": false,
+"fit_score": 79,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Lead BA on a CRM project: requirements through UAT, implementation and adoption"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 18,
+"max": 25,
+"note": "Requirements, process design, testing, adoption, NGO and web tracking shown; CRM / Dynamics 365 not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Proven BA experience; your freelance and volunteer BA work covers some"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 6,
+"max": 10,
+"note": "Meets essentials; BCS and Dynamics certification desirable"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 6,
+"max": 10,
+"note": "Charity: volunteer BA for an NGO"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Licensed sponsor; 12 months from a likely Feb-Mar 2027 start ends just after January 2028"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 5,
+"max": 5,
+"note": "12-month FTC"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day; fixed-term"
+}
+],
+"confidence": "high",
+"recommendation": "apply",
+"verdict": "A 12-month BA contract at the Blue Cross animal charity, leading requirements to UAT and go-live for a new Dynamics 365 rehoming and fostering system. Your requirements, testing and adoption work on BreakPoint and NGO experience fit well; the gap is hands-on CRM experience, which is essential. Right to work: fine for a 12-month contract if it starts by January 2027; interviews are in early January, so check the start and end dates.",
+"match_reasons": [
+"BreakPoint: requirements, business rules, testing every rule, then training and adoption",
+"GDP Foundation (NGO): requirements from teams turned into briefs and process maps",
+"Designed for adoption and privacy, matching the 'human side of change' focus",
+"Google Analytics 4 web tracking (digital platforms desirable)"
+],
+"gaps": [
+"Contract runs past January 2028 (your visa end): ask about the start date",
+"Needs a move: check relocation costs against the salary",
+"CRM experience (ideally Microsoft Dynamics 365) and a CRM implementation are essential",
+"Working with third-party developers and delivery partners",
+"Note: Glassdoor lists this under 'Health Care Service Corporation'; the advert is Blue Cross (UK pet charity)"
+],
+"jd_summary": "Business Analyst - CRM, Blue Cross (pet charity), 12-month FTC, Burford, Oxfordshire, hybrid with 2 office days a week (mandatory), £39,515-42,489, 35 hours. Lead BA for a new Dynamics 365 rehoming and fostering system: requirements, solution design with partners, UAT, go-live, training. Essential: BA experience, CRM (ideally D365) implementation. Closes 17 Dec 2026, interviews w/c 4 Jan 2027.",
+"jd_full": "Business Analyst - CRM, Blue Cross | 35 hours | 12 month fixed term contract | £39,515-£42,489 | Burford, Oxfordshire, hybrid (minimum two days a week in office, mandatory) | closes 17 Dec 2026 | interviews w/c 4 Jan 2027\nCentral Platform programme on Microsoft Dynamics CRM; a new operational system for Rehoming and Fostering Services. Lead BA from requirements elicitation through UAT, implementation and service transition; impact analysis, go-live readiness, training materials and user guidance.\nEssential\n• Proven business analysis experience across systems, processes or organisational change\n• Strong requirements elicitation through the delivery lifecycle\n• Experience with CRM systems, ideally Microsoft Dynamics 365\n• Experience delivering CRM implementations, enhancements or transformation\n• Process design and modelling\n• Translate business needs into requirements and specifications\n• Stakeholder management and communication\n• Supporting solution design, testing and validation\n• Analytical thinking; understanding change impacts and adoption\nDesirable\n• Microsoft Dynamics certification\n• CRM data structures, processes and integrations\n• Digital platforms, websites or marketing technologies\n• BCS Business Analysis qualification\n• Not-for-profit experience\nBenefits: 38 days holiday FTE incl. bank holidays, pension, GP service, CPD support. AI may help prepare applications but must reflect your own experience.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Blue Cross",
+"town": "Burford",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
 "id": "gd-1010343101782",
 "source": "glassdoor",
 "title": "People Analytics Analyst (Fixed Term)",
@@ -225,6 +788,2120 @@
 "notes": "",
 "profile_basis": "master",
 "updated_at": "2026-12-03T08:25:48+00:00"
+},
+{
+"id": "gd-1010343026628",
+"source": "glassdoor",
+"title": "Operations Data and Performance Analyst",
+"company": "Loomis UK",
+"location": "Remote / hybrid (Central region, travel to branches)",
+"salary": "Salary TBC",
+"salary_min": null,
+"salary_max": null,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343026628",
+"easy_apply": false,
+"fit_score": 77,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Operational MI and performance reporting: target family"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 22,
+"max": 25,
+"note": "Excel incl. Power Query, Power BI, KPI design, route modelling shown; labour/SLA data not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Wants analyst/MI experience in a multi-site operation; freelance and GDP work partly cover it"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 10,
+"max": 10,
+"note": "Level 2 Maths and English met (degrees)"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Cash logistics: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 3,
+"max": 10,
+"note": "Permanent; Loomis UK not on the sponsor register"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, hybrid, branch travel"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted 2 Dec, not Easy Apply"
+}
+],
+"confidence": "high",
+"recommendation": "apply",
+"verdict": "An operational MI analyst role turning branch, route, overtime and SLA data into KPI packs and recommendations, using Excel, Power Query and Power BI. Your KPI dashboards, Power Query and last-mile delivery modelling fit well, though they want someone from a multi-site operation. Right to work: permanent role at an employer that isn't a sponsor, so a time-limited visa may count against you.",
+"match_reasons": [
+"GDP Foundation and freelance: built KPI dashboards and Power BI reports",
+"Excel with Power Query, pivots and lookups",
+"MSc last-mile delivery project: modelled delivery zones with rider capacity and traffic constraints",
+"BreakPoint: break-time data for team leaders, which is labour and adherence data"
+],
+"gaps": [
+"Permanent role at an employer that isn't a licensed sponsor: lower chance with a time-limited visa",
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Salary not stated",
+"Needs a verifiable 10-year employment and education history plus credit and criminal checks",
+"Wants experience in a multi-site operation with labour, SLA or route data"
+],
+"jd_summary": "Operations Data & Performance Analyst at Loomis UK (cash-in-transit), hybrid, 40 hours, salary TBC. Daily/weekly/monthly branch and regional KPI reporting, SLA and productivity analysis, overtime and capacity, route efficiency, cost modelling, all in Excel and Power BI. Needs analyst/MI experience in a multi-site operation, advanced Excel incl. Power Query, and a verifiable 10-year history. Apply via the Loomis careers link on Glassdoor (ref REQ000081); include a full job history.",
+"jd_full": "Operations Data & Performance Analyst (Loomis UK) | 40 hours | Hybrid | Salary TBC | Ref REQ000081 | posted 02/12/2026\nLoomis UK provides cash distribution, handling and storage for banks and retailers.\nThe role: provide accurate, timely insight that improves operational control, service delivery, productivity and cost across Loomis UK Operations. Reporting to the Head of Operations; no direct reports.\n• Produce daily, weekly and monthly branch, regional and national reporting with insight packs and recommended actions\n• Maintain KPI definitions, reporting calendars and version control; monitor performance against plan and target\n• Analyse SLA performance, failed or deferred work, stops per hour, route duration and time on site\n• Compare planned vs actual shifts; analyse overtime, labour utilisation and capacity\n• Maintain headcount and resource models\n• Analyse route efficiency, mileage and stop allocation using route-optimisation outputs\n• Analyse operational cost trends; model business cases and track savings\n• Use Excel, Power BI and approved data sources to automate reporting and reconcile data\nAbout you\n• Experience in an analyst, MI, performance or planning role in a multi-site operation\n• Experience with labour, overtime, headcount, SLA, productivity, route, mileage or cost data\n• Advanced Excel (formulas, pivot tables, lookups, Power Query, data validation)\n• Strong analytical skills; data quality, KPI governance and reconciliation\n• Turn analysis into clear recommendations; challenge confidently\n• Willing to travel to Loomis locations\n• Level 2 Maths and English and the right to work in the UK\nNice to have: Power BI dashboards; route optimisation or capacity modelling; a relevant degree\nYou must pass criminal record, credit and ID checks and have a verifiable 10-year employment/education history.\nBenefits: 33 days leave incl. bank holidays, life assurance, pension, EAP.",
+"sponsor_register": "not_found",
+"sponsor_match": "",
+"jd_sponsorship": "right_to_work_required",
+"salary_check": "unknown",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010343285918",
+"source": "glassdoor",
+"title": "Business Analyst (Data Analytics) - Specialty Claims",
+"company": "AXA XL",
+"location": "London, England",
+"salary": "£64k - £77k (Glassdoor Est.)",
+"salary_min": 64000,
+"salary_max": 77000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343285918",
+"easy_apply": false,
+"fit_score": 77,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Claims MI, dashboards and insight in a BA title: reporting/MI target family"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 19,
+"max": 25,
+"note": "Data and analytics, Power BI, visual narratives shown; SQL half, no workshop facilitation"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Asks for demonstrable data and analytics experience"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Insurance: no link, claims knowledge not essential"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; XL Catlin Services (AXA XL) is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, London"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "medium",
+"recommendation": "apply",
+"verdict": "A claims MI and insight role: monitor claims performance, build Power BI dashboards and trend packs for senior forums, support data quality fixes and simplify reporting. It fits your dashboard and insight work; the Glassdoor salary estimate suggests they may expect more experience. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Power BI dashboards and reports for freelance clients showing trends, risks and opportunities",
+"GDP Foundation: KPI dashboards with data quality checks",
+"MSc: presented recommendations from data (EV market strategy)",
+"Can relocate to London almost immediately"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Significant experience with data tools such as SQL expected; yours is working level",
+"Facilitation across Claims, Underwriting and Actuarial",
+"Insurance/claims knowledge not on your CV (not essential)",
+"Salary not stated (Glassdoor estimate £64-77k suggests a more senior hire)"
+],
+"jd_summary": "Business Analyst (Data Analytics), Specialty Claims, AXA XL London. Claims performance MI, Power BI dashboards and trend packs for senior stakeholders, QBR materials, data quality fixes, delegated authority analysis, meeting secretariat. Wants demonstrable data/analytics experience, Power BI and SQL; claims knowledge not essential.",
+"jd_full": "Business Analyst (Data Analytics) - Specialty Claims, AXA XL, London\nSupport Specialty, Financial Lines and Motor Claims in the UK & Lloyd's region with data insight and continuous improvement.\n• Monitor claims performance metrics and give actionable insights to senior stakeholders\n• Provide MI and dashboards for governance\n• Produce Specialty claims trend packs\n• Support the Underwriting Quarterly Business Review with claims materials\n• Support data quality fixes\n• Simplify reporting and reduce manual effort\n• Analyse the Delegated Authority portfolio\n• Ad hoc claims MI\n• Secretarial support for governance meetings\nWhat you'll bring\n• Demonstrable experience in data and analytics\n• Significant digital literacy and data tools such as Power BI, SQL\n• Short visual narratives for senior forums\n• Confident facilitation across Claims, Underwriting, Actuarial\n• Claims/regulatory knowledge and project management beneficial, not essential\nReports to Head of Specialty, Financial Lines & Motor Claims.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "XL CATLIN SERVICES SE T/A 'AXA XL'",
+"town": "LONDON",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010341415345",
+"source": "glassdoor",
+"title": "Business Analyst",
+"company": "MPJ Recruitment (client unnamed)",
+"location": "Manchester, England",
+"salary": "£40k - £45k (Employer Est.)",
+"salary_min": 40000,
+"salary_max": 45000,
+"posted_age": "2d",
+"first_seen": "2026-12-03",
+"email_date": "2026-12-03T12:52:55Z",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010341415345",
+"easy_apply": true,
+"fit_score": 75,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Core BA role: requirements, process mapping, stakeholder work"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 22,
+"max": 25,
+"note": "CV shows requirements, process mapping, stakeholders, Excel; no workshops"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Asks for previous BA experience; CV shows freelance and volunteer BA work"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Sector not stated"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 5,
+"max": 10,
+"note": "Contract type and end client not stated"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Probably permanent; Manchester office, Mon-Fri 9-5"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 3,
+"max": 5,
+"note": "2 days old; Easy Apply -1; recruiter, client unnamed -1"
+}
+],
+"confidence": "medium",
+"recommendation": "apply",
+"verdict": "A plain junior-to-mid BA brief (requirements, process mapping, testing support, reports) that matches your freelance and volunteer BA work well, but it is a recruiter advert with the employer hidden. Right to work: fine; likely permanent, so you'd leave in January 2028, and the employer can't be checked on the sponsor register.",
+"match_reasons": [
+"Freelance BA at Visionize: worked with clients to challenge and document requirements",
+"GDP Foundation: turned requirements into structured briefs and process maps",
+"BreakPoint: defined requirements and business rules and tested them before rollout",
+"Excel (pivot tables, lookups) and presenting to a team"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Recruiter advert: the employer isn't named, so the sponsor licence can't be checked",
+"Asks you to facilitate workshops; your CV only shows presenting BreakPoint",
+"Easy Apply listing: expect high volume"
+],
+"jd_summary": "Business Analyst in a Manchester city-centre office, Mon-Fri 9-5 (7-hour day), £40-45k DOE. Gather and document requirements, map and improve processes, write functional specs, support testing, training and implementation, produce reports. Needs previous BA or similar analytical experience and strong Excel/PowerPoint. Apply via Glassdoor Easy Apply (MPJ Recruitment).",
+"jd_full": "Business Analyst\nMonday-Friday 9am-5pm | £40,000-£45,000 DOE | Manchester\nAbout the Role\nWe are looking for a motivated and analytical Business Analyst to join our team. In this role, you will work closely with stakeholders across the business to identify opportunities for improvement, gather and document requirements, and help deliver effective business and technology solutions.\nThis is an excellent opportunity for someone who enjoys problem-solving, process improvement, and working in a collaborative environment where they can make a real impact.\nKey Responsibilities\n• Gather, analyse, and document business requirements\n• Work with stakeholders to understand business needs and objectives\n• Map and improve business processes and workflows\n• Translate business requirements into functional specifications\n• Support project delivery and change initiatives\n• Facilitate workshops, meetings, and stakeholder discussions\n• Produce reports, documentation, and presentations\n• Identify risks, issues, and opportunities for improvement\n• Collaborate with technical teams, project managers, and end users\n• Assist with testing, training, and implementation activities\nSkills & Experience\n• Previous experience as a Business Analyst or in a similar analytical role\n• Strong communication and stakeholder management skills\n• Excellent problem-solving and analytical abilities\n• Experience gathering and documenting requirements\n• Ability to manage multiple priorities and deadlines\n• Strong attention to detail\n• Proficiency with Microsoft Office tools, particularly Excel and PowerPoint\nPersonal Attributes\n• Proactive and self-motivated\n• Collaborative team player\n• Strong organisational skills\n• Adaptable and willing to learn\n• Customer-focused mindset\nBenefits\n• Competitive salary\n• Monday - Friday 9am-5pm, 7-hour shift\n• 25 days annual leave + bank holidays\n• Supportive, friendly, fast-paced team culture\n• Modern, city-centre office environment\n• Dress-down Fridays\n• Pension contribution",
+"sponsor_register": "possible",
+"sponsor_match": "",
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_general",
+"recruiter": true,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010341837696",
+"source": "glassdoor",
+"title": "Analyst (Regions)",
+"company": "Network Rail",
+"location": "Cardiff or Swindon (60% in office)",
+"salary": "£35,582 - £43,400 (Employer provided)",
+"salary_min": 35582,
+"salary_max": 43400,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010341837696",
+"easy_apply": false,
+"fit_score": 75,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 16,
+"max": 20,
+"note": "Performance reporting and business improvement analyst, with forecasting and modelling"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 15,
+"max": 25,
+"note": "Degree, stats, Power BI, investment appraisal shown; strong Python/R and SQL not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 15,
+"max": 15,
+"note": "No experience level stated; criteria can be learnt in role"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 10,
+"max": 10,
+"note": "Relevant degree (BSc Data Science, MSc Business Analytics)"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Rail: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Network Rail Infrastructure is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, Cardiff or Swindon"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "apply",
+"verdict": "A regional performance and improvement analyst role: management reporting packs, a Power BI self-service suite, benefits tracking and forecasting models. Your degrees, Power BI and CAPEX/ROI modelling fit, but they would ideally like strong Python or R and SQL; they say criteria can be learnt in the role. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"MSc Business Analytics (Distinction) and BSc Data Science with statistics and econometrics",
+"Power BI dashboards and KPI reporting",
+"MSc EV project: demand, CAPEX and ROI modelling (investment appraisal)",
+"GDP Foundation: proposed process changes from data analysis"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Ideally strong Python or R and SQL; yours is working SQL and assisted Python only",
+"Predictive modelling experience expected",
+"Drugs and alcohol test and safety behaviour required"
+],
+"jd_summary": "Analyst (Regions), Network Rail Wales & Western, Cardiff or Swindon, 60% office, permanent, £35.6-43.4k, 35-hour week. Management reporting packs, Power BI self-service suite, benefits tracking, forecasting and predictive models, investment appraisal. Ideally a relevant degree, stats/forecasting, Python or R, SQL, Power BI, Excel. Closes 15 Dec 2026; interviews 5-11 Jan 2027.",
+"jd_full": "Analyst (Regions), Network Rail Wales & Western region | Cardiff or Swindon | Permanent | £35,582-£43,400 (Band 4B) | 35 hours | 60% in office | closes 15 Dec 2026 | interviews 5, 6, 8 or 11 Jan 2027\nOverview: accurate, timely reporting of performance; identify and track improvement initiatives with descriptive, predictive and prescriptive analysis.\n• Produce reporting packs for management reviews\n• Develop the Power BI self-service reporting suite\n• Support impact assessment of change and investment programmes; track benefits realisation\n• Identify improvement opportunities through data analysis\n• Develop predictive and prescriptive models; short and long-term forecasts\n• Demand forecasting and investment appraisals\n• Present insights to regional leaders\n• Develop financial models to validate efficiency assumptions; support budget holders\nYou will ideally have\n• Degree or postgraduate qualification in Computer Science, Mathematics, Statistics or equivalent\n• Strong analytical skills; statistical forecasting\n• Predictive modelling and visualisation\n• Strong Python or R, SQL, MS Power Platform (Power BI), SharePoint and Excel\n• Analysing large datasets\n• Safe behaviour\nSet you apart: economic analysis or investment appraisal; professional body membership; strategic thinking.\nNot sure you meet all requirements? Let us decide: some criteria may be learnt in role.\nBenefits: 75% leisure travel discount, 28 days + bank holidays, hybrid. Drugs and alcohol test required.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Network Rail Infrastructure",
+"town": "Manchetser",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010061098145",
+"source": "glassdoor",
+"title": "Business Analyst (fixed term to April 2029)",
+"company": "believe housing",
+"location": "Bishop Auckland / Seaham, County Durham (hybrid)",
+"salary": "£44,710 - £46,108 (Employer provided)",
+"salary_min": 44710,
+"salary_max": 46108,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010061098145",
+"easy_apply": false,
+"fit_score": 74,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "BA on a transformation programme: requirements, process mapping, system implementation"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 17,
+"max": 25,
+"note": "Requirements, process mapping, process review and adoption shown; workshops and supplier management not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 15,
+"max": 15,
+"note": "No experience level stated in the advert (full spec not loaded)"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Social housing: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 3,
+"max": 10,
+"note": "Fixed term to April 2029: runs past January 2028"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Contract runs past January 2028; commutable from Newcastle"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Re-posted in the last day"
+}
+],
+"confidence": "medium",
+"recommendation": "apply",
+"verdict": "A business analyst role on believe housing's operating-model transformation in County Durham, within commuting distance of Newcastle: requirements, process mapping, system implementation support and embedding new ways of working. It fits your BA work well, but the contract runs to April 2029, past your visa. Right to work: the contract runs past January 2028, so ask whether a shorter term or an earlier end is possible.",
+"match_reasons": [
+"BreakPoint: requirements and business rules, testing and team adoption",
+"GDP Foundation: process maps, root cause analysis and process change proposals",
+"Freelance BA: challenged and documented client requirements",
+"Based in Newcastle: Seaham and Bishop Auckland are commutable"
+],
+"gaps": [
+"Contract runs past January 2028 (your visa end): ask about the start date",
+"Facilitating workshops is part of the role; your CV only shows presenting BreakPoint",
+"Project management support and supplier management on system implementations",
+"Full job description not loaded: check the person specification for experience asked"
+],
+"jd_summary": "Business Analyst on believe housing's Target Operating Model programme, fixed term until April 2029, hybrid from Bishop Auckland or Seaham, £44,710-46,108. Requirements gathering, process mapping and modelling, workshops, project and BA support to system implementations, supplier management, embedding new ways of working. Closes 5 Jan 2027, interviews 18 Jan 2027. Applications via believe housing's website.",
+"jd_full": "Business Analyst, believe housing | fixed term to April 2029 | £44,710-£46,108 | Bishop Auckland or Seaham, hybrid | closes 11.59pm Tuesday 5 January 2027 | interviews Monday 18 January 2027\nJoin the Target Operating Model (TOM) programme: new technologies, reimagined services and change across the business.\nAbout the role: help the organisation get maximum value from corporate systems; lead stakeholder engagement, map processes with colleagues, facilitate workshops and ask tricky questions.\nResponsibilities\n• Support project scope and objectives with stakeholders; design fit-for-purpose solutions\n• Project management and business analysis support to system implementations, changes or upgrades\n• Point of escalation for project issues\n• Manage suppliers and third parties during the project lifecycle\n• Requirements gathering, process mapping and modelling\n• Process reviews and improvement recommendations\n• Embed new ways of working and system enhancements\nOffer: up to 33 days leave plus four volunteering days, pension, healthcare, flexible working.\nApplications must be submitted via the believe housing website. Disability Confident Employer.",
+"sponsor_register": "not_found",
+"sponsor_match": "",
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342002516",
+"source": "glassdoor",
+"title": "Pricing Analyst",
+"company": "SBFM",
+"location": "Leeds, England (head office)",
+"salary": "£60k (Employer Est.)",
+"salary_min": 60000,
+"salary_max": 60000,
+"posted_age": "1d",
+"first_seen": "2026-12-03",
+"email_date": "2026-12-03T12:52:55Z",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342002516",
+"easy_apply": false,
+"fit_score": 72,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 12,
+"max": 20,
+"note": "Pricing analyst: commercial analysis, adjacent to target roles"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 23,
+"max": 25,
+"note": "Advanced Excel, numerical work, pricing and cost analysis (Visionize) all shown"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 15,
+"max": 15,
+"note": "No experience level stated"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Facilities management: no link, not required"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 3,
+"max": 10,
+"note": "Permanent; SBFM not on the sponsor register"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, Leeds office"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "1 day old, apply on employer site"
+}
+],
+"confidence": "medium",
+"recommendation": "apply",
+"verdict": "An Excel-heavy pricing analyst role building customer pricing for a cleaning and FM company; your Excel and freelance pricing and cost analysis fit the brief, though a salary of up to £60k suggests they may want more experience than the advert says. Right to work: permanent role at an employer that isn't a sponsor, so a time-limited visa may count against you.",
+"match_reasons": [
+"Freelance BA: pricing and cost analysis to support client growth decisions",
+"Excel: pivot tables, lookups and Power Query",
+"MSc projects: financial modelling with CAPEX and ROI metrics",
+"Worked with client teams to turn data into decisions"
+],
+"gaps": [
+"Permanent role at an employer that isn't a licensed sponsor: lower chance with a time-limited visa",
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Salary up to £60k hints at an experienced hire even though no years are stated",
+"Pricing for a cleaning and facilities firm: no sector link"
+],
+"jd_summary": "Pricing Analyst at SBFM head office in Leeds, 37.5 hours, up to £60k. Use Excel pricing models and templates to price soft-FM (cleaning) contracts with Sales and Finance, maintain pricing tools, report on profitability. Wants advanced Excel (formulas, pivots), strong numeracy and attention to detail. Apply on the employer's site via Glassdoor.",
+"jd_full": "Pricing Analyst (SBFM, Leeds head office, up to £60,000, 37.5 hours)\nSBFM is a leading provider of soft facilities management services, delivering cleaning and support services across the UK.\nThe Role\nWorking closely with Sales and Finance teams, you will develop accurate, competitive and commercially sustainable pricing. You will analyse data, work with pricing models and maintain the tools and templates used to support customer pricing decisions.\nKey Responsibilities\n• Input, organise and analyse data using Microsoft Excel to calculate accurate customer pricing\n• Work with Sales and Finance teams so pricing aligns with business objectives and customer requirements\n• Maintain and update pricing templates, models and tools\n• Produce reports and analysis to support commercial decision-making\n• Review pricing information to ensure profitability and alignment with financial targets\n• Ensure pricing activities follow company policies and procedures\n• Manage multiple pricing requests and meet deadlines\nAbout You\n• Advanced Microsoft Excel skills, including formulas, pivot tables and data analysis\n• Strong numerical ability and excellent attention to detail\n• Ability to interpret data and apply pricing models accurately\n• Good communication skills and collaborative working\n• Strong organisational skills; works to deadlines in a fast-paced environment",
+"sponsor_register": "not_found",
+"sponsor_match": "",
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010343643067",
+"source": "glassdoor",
+"title": "IT Business Analyst",
+"company": "Innserve",
+"location": "Tadcaster, England (hybrid)",
+"salary": "£38k - £45k (Employer Est.)",
+"salary_min": 38000,
+"salary_max": 45000,
+"posted_age": "Just posted",
+"first_seen": "2026-12-03",
+"email_date": "2026-12-03T12:52:55Z",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343643067",
+"easy_apply": false,
+"fit_score": 71,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "IT BA: requirements, process mapping and redesign, specs, UAT"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 18,
+"max": 25,
+"note": "Process mapping, requirements, root cause, UAT shown; no user stories, acceptance criteria or workshops yet"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Asks for demonstrable BA experience in IT-enabled change; CV shows BreakPoint and freelance BA"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Drinks dispense field service: no link, not required"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 3,
+"max": 10,
+"note": "Permanent; Innserve not on the sponsor register"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, hybrid, Tadcaster"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Just posted, apply on employer site"
+}
+],
+"confidence": "high",
+"recommendation": "apply",
+"verdict": "A genuine IT business analyst role (process mapping, requirements, specs, UAT, ERP change) that matches your BreakPoint and freelance BA work, though they want someone already experienced and ask for user stories and acceptance criteria you can't claim yet. Right to work: permanent role at an employer that isn't a sponsor, so a time-limited visa may count against you.",
+"match_reasons": [
+"BreakPoint at EE: defined requirements and business rules for a live tool and tested every rule before rollout",
+"GDP Foundation: process maps and root cause analysis of inefficient processes",
+"Freelance BA: challenged and documented client requirements",
+"Jira, Power BI and working SQL cover the desirable tools"
+],
+"gaps": [
+"Permanent role at an employer that isn't a licensed sponsor: lower chance with a time-limited visa",
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Essential: user stories, acceptance criteria and workshop facilitation, which your CV doesn't show yet",
+"Wants experience of systems integration, data flows and third-party suppliers"
+],
+"jd_summary": "IT Business Analyst at Innserve (drinks dispense services), hybrid from Tadcaster, 35 hours, £38-45k. Discover and define requirements, map and redesign end-to-end processes, write specifications, support UAT and ERP/core systems change. Essential: demonstrable BA experience, process mapping, user stories and acceptance criteria. Apply on the employer's site via the Glassdoor 'Apply on employer site' button.",
+"jd_full": "IT Business Analyst (Innserve, Tadcaster, hybrid, 35 hours Mon-Fri)\n• Competitive salary from £38,000, negotiable to £45,000 depending on experience\n• Hybrid working; 23 days holiday + 8 bank holidays; Flex Pot benefits\nYour typical day\nYou will connect business strategy, operational needs and technology delivery. This IT role discovers and defines requirements, maps and redesigns end-to-end processes, assesses options, and translates agreed outcomes into clear specifications that delivery teams and suppliers can implement and test.\nWorking across IT and the wider business, you will lead initiatives including simplifying complex processes and systems, improving data quality and control, enabling automation and self-service, and supporting strategic change including ERP and core systems transformation.\nEssential skills/experience\n• Demonstrable business analysis experience within IT-enabled change, transformation or complex operational environments\n• Strong process mapping, requirements engineering, workshop facilitation and stakeholder management skills\n• Ability to analyse complex information, identify root causes and present practical recommendations\n• Experience producing high-quality process maps, user stories, acceptance criteria, business rules and process requirements documents\n• Experience supporting UAT, defect management, implementation and benefits review\n• Clear written and verbal communication, with the confidence to challenge constructively\n• Good understanding of systems integration, data flows, information security, data protection and operational controls\n• Highly organised, pragmatic approach\nDesirable\n• ERP selection or implementation, field service, supply chain, customer service or finance transformation\n• Agile and waterfall delivery; Azure DevOps, Jira or similar\n• Working knowledge of BPMN, UML, Lean process improvement, Power BI, SQL or data modelling\n• Working with third-party software suppliers and system integrators",
+"sponsor_register": "not_found",
+"sponsor_match": "",
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1009701017919",
+"source": "glassdoor",
+"title": "Business Analyst",
+"company": "NHS Supply Chain",
+"location": "Nottingham or Alfreton (2 office days)",
+"salary": "£37,502 rising to £41,669 (Employer provided)",
+"salary_min": 37502,
+"salary_max": 41669,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1009701017919",
+"easy_apply": false,
+"fit_score": 71,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 16,
+"max": 20,
+"note": "BA title, but mostly economic, pricing and financial analysis"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 22,
+"max": 25,
+"note": "Research, data extraction, pricing/cost modelling, Power BI shown; IBM Cognos not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Wants previous BA experience; freelance and volunteer BA cover it"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Healthcare supply chain: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 3,
+"max": 10,
+"note": "Permanent; NHS Supply Chain (SCCL) not found on the sponsor register"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, hybrid"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted 2 Dec"
+}
+],
+"confidence": "medium",
+"recommendation": "apply",
+"verdict": "An analyst role at NHS Supply Chain doing economic and product analysis, pricing and margin checks and basic financial modelling for business cases. Your market research, pricing and cost analysis and CAPEX/ROI modelling fit well. Right to work: permanent role at an employer that isn't a sponsor, so a time-limited visa may count against you.",
+"match_reasons": [
+"Freelance: market and competitor insight plus pricing and cost analysis",
+"MSc EV project: demand, CAPEX and ROI modelling",
+"Freelance Business Analyst (Aug 2024 - Jan 2026)",
+"Power BI dashboards; willing to learn Python as the advert allows"
+],
+"gaps": [
+"Permanent role at an employer that isn't a licensed sponsor: lower chance with a time-limited visa",
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Financial modelling for business cases expected; yours is from degree projects",
+"IBM Cognos not on your CV"
+],
+"jd_summary": "Business Analyst (Data & Technology, Trading and Analyst) at NHS Supply Chain, hybrid with 2 days a week in Nottingham or Alfreton, permanent, £37,502 rising to £41,669 over 3 years. Economic and product analysis, trend reporting, pricing and margin review, basic financial modelling for business cases. Wants previous BA experience, Excel and Cognos; Python/Power BI or willingness. Closes 11 Dec 2026.",
+"jd_full": "Business Analyst, NHS Supply Chain (SCCL) | Data & Technology - Trading and Analyst | hybrid, 2 days/week Nottingham or Alfreton | Permanent | £37,502 rising to £41,669 over three years | closes 11 Dec 2026\nUndertake economic and product analyses, monitor and report on trends and their financial impact, evaluate pricing and margin performance.\nEvery day you will\n• Research primary data sources and analyse key themes and trends\n• Carry out designated economic research activities\n• Provide basic financial modelling into business cases, costs and schedules; extract and combine data for reports\n• Help develop financial policies, guidelines and protocols\n• Resolve complex queries from customers or suppliers\nSkills\n• Previous experience in a Business Analyst role\n• Research and interpret economic trends\n• Extract, combine and interpret data\n• Building or contributing to financial models for business cases, pricing and cost analysis\n• Financial background advantageous, not essential\n• Excel and IBM Cognos\n• Python and Power BI, or willingness to learn\n• Strong stakeholder management\nBenefits: 27 days + bank holidays, bonus, 12% employer pension, hybrid.",
+"sponsor_register": "not_found",
+"sponsor_match": "",
+"jd_sponsorship": "silent",
+"salary_check": "meets_new_entrant",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342965433",
+"source": "glassdoor",
+"title": "Analyst (Design & Delivery, Marketing)",
+"company": "Nationwide Building Society",
+"location": "Swindon or London (2 office days)",
+"salary": "From £32,000 (Employer provided)",
+"salary_min": 32000,
+"salary_max": 32000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342965433",
+"easy_apply": false,
+"fit_score": 68,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 12,
+"max": 20,
+"note": "Database marketing and campaign delivery analyst: adjacent"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 18,
+"max": 25,
+"note": "Data checks, Excel, controls and privacy shown; campaign tools, Pega and FS experience not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Wants campaign or controlled operational delivery experience"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "Pega certification or willingness to work towards it"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Financial services or regulated industry listed; you have none"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Nationwide is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, hybrid"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "maybe",
+"verdict": "An entry-friendly analyst role building customer selections and running quality checks for Nationwide's member communications. It is more database marketing than business analysis, and the starting salary is modest. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"GDP Foundation: quality checks for accuracy and consistency on sensitive data",
+"Privacy by design on BreakPoint: user codes, no free text, 14-day retention",
+"Excel and working SQL",
+"Clear communication with technical and non-technical colleagues"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Database marketing / campaign tools (Pega, Adobe Campaign) not on your CV",
+"Financial services or regulated-industry experience listed as a minimum",
+"Starting salary £32k, below the £33,400 new-entrant sponsorship rate if you later needed sponsorship"
+],
+"jd_summary": "Analyst in Nationwide's Marketing & Communications Design & Delivery team, Swindon or London, 2 office days/week, permanent, from £32k. Turn campaign requirements into customer selections and builds across email, mail, app and SMS; quality checks, reconciliations and audit evidence. Wants campaign or controlled operational experience, SQL/Excel or campaign tools, attention to detail; Pega cert or willingness. Closes 10 Dec 2026.",
+"jd_full": "Analyst, Design & Delivery team (Marketing & Communications), Nationwide Building Society | Swindon or London | from £32,000 | Permanent | closes 10 Dec 2026 | ref 6143\nBuild a career in database marketing, customer communications and campaign delivery: deliver relevant, timely and compliant communications across email, direct mail, Internet Banking, SMS and app.\nWhat you'll be doing\n• Turn campaign requirements into customer selections and campaign builds\n• Quality checks, reconciliations and controls before release\n• Investigate data or campaign issues and escalate\n• Keep accurate records and evidence for governance\n• Work across Marketing & Communications and business areas\nAs a minimum you'll have\n• Experience delivering or supporting marketing campaigns, customer communications or controlled operational activity\n• Experience with databases or large datasets using SQL, Excel, Pega Customer Decision Hub, Adobe Campaign or similar\n• Attention to detail; quality checks and audit trails\n• Analytical and problem-solving skills\n• Strong written and verbal communication\n• Organisation and prioritisation\n• Understanding of customer permissions, risk controls and regulation\n• Pega Certified Decisioning Consultant, or willingness to work towards it\n• Experience within financial services or another regulated industry\n• Experience with decisioning, marketing automation or campaign platforms\nHybrid: at least two days a week in Swindon or London. Benefits: 25 days, private medical, pension, bonus.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Nationwide Building Society",
+"town": "Swindon",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "below_threshold",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010343394841",
+"source": "glassdoor",
+"title": "Insight Analyst",
+"company": "Foundever",
+"location": "Remote (UK)",
+"salary": "Not stated",
+"salary_min": null,
+"salary_max": null,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343394841",
+"easy_apply": false,
+"fit_score": 68,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 12,
+"max": 20,
+"note": "Data insight analyst for contact-centre clients: adjacent"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 20,
+"max": 25,
+"note": "Power BI, Excel, stakeholder insight shown; SQL half, Alteryx and Azure not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 6,
+"max": 15,
+"note": "2+ years in an analytics or insight role (essential)"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 6,
+"max": 10,
+"note": "Contact-centre data: you work in an EE contact centre"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Foundever GB Limited is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, fully remote UK"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "maybe",
+"verdict": "An experienced insight analyst role for a customer-experience outsourcer, needing 2+ years in analytics and SQL or Python. Your EE contact-centre and BreakPoint data experience is a real plus, but the experience bar and coding ask are above your level. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Works in an EE contact centre and built BreakPoint on break and adherence data",
+"Power BI dashboards and Excel",
+"Freelance: turned client data into business-friendly insight",
+"MSc Business Analytics"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Fully remote: check you'd be employed in the UK, so it counts as UK experience",
+"2+ years in an analytics or insight role is essential",
+"SQL, Python or similar programming is essential; your SQL is working level",
+"Salary not stated"
+],
+"jd_summary": "Insight Analyst at Foundever (CX outsourcing), UK remote. Lead analysis of customer and colleague data for clients, prepare data with engineering teams, Azure/Alteryx/Power BI, present to Head-of to C-suite. Essential: 2+ years analytics, SQL or Python. Preferred: contact-centre data.",
+"jd_full": "Insight Analyst, Foundever (UK Remote) | Req 420853\nSupport growth across the Insight & Analytics client portfolio; analyse customer and colleague data to help clients and operations.\nProject management: manage own workload; plans/kanban; code QA and dashboard UAT\nData analysis: source and prepare data with data engineering and data science; analyse in Azure, Alteryx or client tools; present clearly; shape analysis into improvement projects\nStakeholder management: capture data requirements; turn analysis into insight; present to Head-of to C-suite\nSkills\n• 2+ years in a similar analytics or insight role (essential)\n• 1+ years with contact centre data (preferred)\n• 1+ year in BPO (preferred)\n• SQL, Python or similar programming (essential)\n• PowerPoint and Excel\n• Basic-intermediate Power BI or Tableau\n• Alteryx (nice to have)\n• Strong communication; problem solving",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "FOUNDEVER GB LIMITED",
+"town": "Coventry",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "unknown",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342877099",
+"source": "glassdoor",
+"title": "Business Analyst (West Midlands Pension Fund)",
+"company": "City of Wolverhampton Council (West Midlands Pension Fund)",
+"location": "Wolverhampton, England (2 office days)",
+"salary": "£45,529 - £50,908 (Employer provided)",
+"salary_min": 45529,
+"salary_max": 50908,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342877099",
+"easy_apply": false,
+"fit_score": 64,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Core BA role: KPIs, process mapping, procedures, systems and data maps"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 14,
+"max": 25,
+"note": "Process mapping, KPIs, stakeholders shown; change management depth and FS background not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 6,
+"max": 15,
+"note": "Wants an experienced BA with extensive change management knowledge"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 0,
+"max": 10,
+"note": "Strong background in regulatory or financial services expected"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; City of Wolverhampton Council is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, hybrid"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "maybe",
+"verdict": "A pension fund BA role (Grade 7) mapping processes, KPIs, procedures and system/data flows across a transformation programme. The work fits, but they want an experienced BA with a regulatory or financial services background. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Defined KPIs and built KPI dashboards at GDP Foundation",
+"Process maps and root cause analysis",
+"Freelance: client data pipeline from several sources (data flows)"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Strong regulatory or financial services background expected",
+"'Extensive knowledge of change management principles' asked for"
+],
+"jd_summary": "Business Analyst, West Midlands Pension Fund (City of Wolverhampton Council), Grade 7, £45,529-50,908, permanent, 2 days a week in the i9 Wolverhampton office. Define KPIs and processes, map processes with system dependencies and controls, write procedures, prepare systems and data maps. Wants an experienced BA with a regulatory or FS background. Apply via wmjobs.co.uk.",
+"jd_full": "Business Analyst, West Midlands Pension Fund (WMPF) | Grade 7 £45,529-£50,908 | 37 hours | Permanent | i9 building, Wolverhampton, 2 office days a week\nOne of the UK's largest pension funds (330,000 members, £21bn assets). Finance, Resources and Transformation Service Area.\n• Understand major change programmes and help deliver business benefits\n• Build relationships with business users and understand requirements\n• Define and analyse KPIs and processes; reduce waste; increase straight-through processing\n• Map and document processes with system dependencies, risks and controls\n• Prepare procedures documentation\n• Prepare systems and data maps\nAbout you: an experienced, proactive BA with a strong background in regulatory or financial services; process mapping, stakeholder engagement, operational improvement.\nBenefits: 26 days + bank holidays, study support for professional exams, 6-week induction. Apply via www.wmjobs.co.uk.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "City of Wolverhampton Council",
+"town": "Wolverhampton",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342361152",
+"source": "glassdoor",
+"title": "Governance Analyst",
+"company": "Close Brothers",
+"location": "London, England (hybrid)",
+"salary": "£43k - £60k (Glassdoor Est.)",
+"salary_min": 43000,
+"salary_max": 60000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342361152",
+"easy_apply": false,
+"fit_score": 62,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 12,
+"max": 20,
+"note": "Risk and governance analyst (End User Computing controls): adjacent"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 17,
+"max": 25,
+"note": "Stakeholders, MI, process improvement shown; governance/risk/controls experience not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 6,
+"max": 15,
+"note": "Wants experience in governance, risk or controls that the CV doesn't have"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Banking: no experience, but they welcome people without FS experience"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Close Brothers Group plc is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, London hybrid"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "medium",
+"recommendation": "maybe",
+"verdict": "A governance analyst role running End User Computing risk policies, inventories, training and attestations at a bank that welcomes people from outside financial services. It is a step sideways into risk and controls, which your CV doesn't show. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Stakeholder work with managers, clients and frontline colleagues",
+"Business rules and controls thinking from BreakPoint (privacy by design, data retention)",
+"KPI dashboards and accurate MI at GDP Foundation"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Wants experience in governance, operational risk, controls or compliance",
+"Delivering EUC training and attestations: new territory",
+"Salary not stated (Glassdoor estimate £43-60k)"
+],
+"jd_summary": "Governance Analyst, Close Brothers Retail (Premium, Motor, Savings), London hybrid. Run End User Computing governance: policies, inventories, training, annual attestations, divisional policy frameworks, stakeholder reporting. Wants governance/risk/controls experience; welcomes applicants without financial services experience.",
+"jd_full": "Governance Analyst, Close Brothers Governance Risk and Oversight team (Retail division)\nWe welcome applications from people of all backgrounds, including those without financial services experience.\nResponsibilities\n• Lead and coordinate End User Computing (EUC) governance across the Retail Division\n• Maintain Retail EUC policies, procedures and inventories in line with Group standards\n• Deliver EUC training, awareness and annual attestation\n• Support divisional policy frameworks traceable to Group policy and regulation\n• Build relationships and provide governance insight and reporting\nYou will bring\n• Experience in governance, risk, operational risk, controls, compliance or a related regulatory environment\n• Understanding of policy, framework or control management\n• Excellent stakeholder management and communication\n• Organised, analytical, able to deliver accurate MI\n• Curious and proactive about data, technology and process improvement\nHybrid working.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Close Brothers Group plc",
+"town": "London",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342179936",
+"source": "glassdoor",
+"title": "Business Analyst",
+"company": "APCOA Parking",
+"location": "Remote (UK)",
+"salary": "£50,000 (Employer provided)",
+"salary_min": 50000,
+"salary_max": 50000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342179936",
+"easy_apply": false,
+"fit_score": 60,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Core BA role: requirements, as-is/to-be mapping, gap analysis, UAT"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 15,
+"max": 25,
+"note": "Requirements, process mapping, AI-assisted delivery shown; user stories, acceptance criteria, Azure DevOps not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 2,
+"max": 15,
+"note": "3-5+ years as a BA (experience_3y gate: capped at 60)"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 10,
+"max": 10,
+"note": "Degree in business or related met"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Parking: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Apcoa Parking is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, fully remote UK"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "maybe",
+"verdict": "A remote BA role that likes AI-assisted delivery (a plus for your Claude Code work) but asks for 3-5+ years as a BA and user stories with acceptance criteria. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Builds internal tools with AI coding assistants (BreakPoint with Claude Code)",
+"Process mapping and requirements at GDP Foundation and Visionize",
+"Tested business rules before rollout (UAT support)"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Fully remote: check you'd be employed in the UK, so it counts as UK experience",
+"3-5+ years as a Business Analyst required",
+"User stories and acceptance criteria required; you can't claim them yet",
+"Facilitating workshops expected"
+],
+"jd_summary": "Business Analyst at APCOA Parking, 100% remote UK, permanent, £50k. Requirements workshops, as-is/to-be maps, gap analysis, user stories in Azure DevOps, UAT, using AI tools such as GitHub Copilot. Needs 3-5+ years as a BA.",
+"jd_full": "Business Analyst, APCOA Parking | £50,000 + benefits | 100% remote (UK) | permanent\n• Facilitate workshops and interviews to gather requirements\n• Create as-is and to-be process models (Lucidchart, Miro)\n• Gap analysis and impact assessments\n• Translate needs into functional and non-functional specifications and developer tasks\n• Break requirements into user stories with acceptance criteria; maintain the backlog in Azure DevOps\n• Manage scope and priorities across workstreams\n• Use AI tools including GitHub Copilot to speed up requirements and ticket work\n• Assist with UAT planning\nRequired\n• 3-5+ years as a Business Analyst in a commercial environment\n• Stakeholder management; documentation (BRDs, FRDs, user stories, process maps)\n• Experience using AI to speed up processes\n• Azure DevOps (desirable); data analysis (desirable); SQL and C# (advantageous)\n• Degree in Business, IT or related; BCS/IIBA desirable",
+"sponsor_register": "possible",
+"sponsor_match": {
+"name": "Apcoa Parking",
+"town": "Uxbridge",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010343005565",
+"source": "glassdoor",
+"title": "Business Analyst - FTC 18 months",
+"company": "Compass Community (Compass Children's Homes)",
+"location": "Birmingham, England (national travel)",
+"salary": "£55,000 (Employer provided)",
+"salary_min": 55000,
+"salary_max": 55000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343005565",
+"easy_apply": false,
+"fit_score": 60,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "Core BA role in a programme and project team"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 18,
+"max": 25,
+"note": "Requirements, stakeholders, delivery methods, O365 shown; user stories/backlogs and BPMN not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 2,
+"max": 15,
+"note": "3-5+ years as a Business Analyst (experience_3y gate: capped at 60)"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 10,
+"max": 10,
+"note": "Degree met"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Children's care: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 3,
+"max": 10,
+"note": "18-month FTC likely runs past January 2028"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Contract likely runs past January 2028; Birmingham with national travel"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "maybe",
+"verdict": "An 18-month BA contract at a children's care provider needing 3-5+ years' BA experience and skills in user stories and backlogs. The experience bar and contract length are both problems. Right to work: an 18-month contract starting in 2027 would run past January 2028.",
+"match_reasons": [
+"Requirements and stakeholder work at Visionize and GDP Foundation",
+"Understanding of Waterfall, Agile and hybrid delivery",
+"Backlog refinement within iterative delivery"
+],
+"gaps": [
+"Contract runs past January 2028 (your visa end): ask about the start date",
+"Needs a move: check relocation costs against the salary",
+"3-5+ years as a Business Analyst required",
+"User stories, epics and BPMN required; you can't claim user stories yet",
+"Workshops and prototyping sessions expected"
+],
+"jd_summary": "Business Analyst, 18-month FTC, Compass Community (children's care, fostering, education), Birmingham with national travel, £55k. Requirements across the lifecycle, workshops, specs and user stories, Agile support, UAT, business readiness. Needs 3-5+ years as a BA.",
+"jd_full": "Business Analyst - FTC 18 months, Compass Community | Birmingham | £55,000 | national travel\n• Gather and analyse requirements through the lifecycle\n• Workshops, interviews and prototyping sessions\n• Functional and non-functional specs, user stories and documentation\n• Support Agile development and delivery teams\n• Assist with UAT and business readiness\n• Manage scope and changes with project managers\nSkills & Experience\n• 3-5+ years as a Business Analyst\n• Degree or equivalent; strong Maths and English\n• Requirements gathering from diverse stakeholders\n• Agile, Waterfall or hybrid\n• User stories, epics and backlogs\n• Process mapping tools (Visio, Lucidchart, Draw.io); BPMN\n• O365\n• BA qualifications a plus",
+"sponsor_register": "possible",
+"sponsor_match": {
+"name": "Compass Community Care Ltd",
+"town": "Newtown",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010343713631",
+"source": "glassdoor",
+"title": "HRIS Analyst (12 Month FTC)",
+"company": "AB Agri (ABF Group Services)",
+"location": "Peterborough or Liverpool (hybrid)",
+"salary": "Not stated",
+"salary_min": null,
+"salary_max": null,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343713631",
+"easy_apply": false,
+"fit_score": 56,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 12,
+"max": 20,
+"note": "HR systems analyst: configuration-heavy"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 9,
+"max": 25,
+"note": "Requirements, testing, data validation shown; SAP SuccessFactors configuration not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 6,
+"max": 15,
+"note": "Wants an experienced HRIS analyst with live SuccessFactors work"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "No link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "12-month FTC at a licensed sponsor; check it ends by January 2028"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 5,
+"max": 5,
+"note": "12-month FTC"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day; fixed-term"
+}
+],
+"confidence": "high",
+"recommendation": "maybe",
+"verdict": "A 12-month HR systems role configuring and supporting SAP SuccessFactors. The contract suits your visa, but hands-on SuccessFactors configuration is the core requirement and isn't on your CV. Right to work: fine; a 12-month contract fits if it starts by January 2027.",
+"match_reasons": [
+"Requirements gathering and documentation",
+"Tested business rules before release; data validation and quality checks"
+],
+"gaps": [
+"Contract runs past January 2028 (your visa end): ask about the start date",
+"Needs a move: check relocation costs against the salary",
+"Hands-on SAP SuccessFactors configuration is essential",
+"HR processes, permissions and integrations experience expected",
+"Salary not stated"
+],
+"jd_summary": "HRIS Analyst, 12-month FTC, ABF Group Services (via AB Agri), Peterborough or Liverpool, hybrid. Configure and support SAP SuccessFactors, handle incidents, gather requirements, deliver system changes, integrations and data loads, security roles. Needs live SuccessFactors configuration experience.",
+"jd_full": "HRIS Analyst (12 Month Fixed Term Contract), ABF Group Services | Peterborough or Liverpool, hybrid\n• Configure, maintain and enhance SAP SuccessFactors\n• Manage incidents, service requests and user queries\n• Gather and document requirements; recommend solutions\n• Deliver system changes: design, configuration, testing, deployment\n• Support integrations, data loads, reporting and interfaces\n• Administer security, role-based permissions and data governance\n• Support SuccessFactors releases\nWhat you'll bring\n• Experience supporting and configuring SAP SuccessFactors in a live environment\n• Hands-on configuration: permissions, workflows, business rules, MDF objects, reporting, templates, data imports\n• Full lifecycle delivery of system changes\n• Analytical, troubleshooting, data validation and documentation skills\n• Understanding of HR processes, HR data, security and privacy\n• Stakeholder management\nBenefits: up to 10% pension match, up to 10% bonus, buy holiday, free lunch.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "AB Agri Limited",
+"town": "Peterborough",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "unknown",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342846108",
+"source": "glassdoor",
+"title": "Operations Analyst",
+"company": "Zable (formerly Lendable)",
+"location": "London, England (hybrid)",
+"salary": "£37k - £50k (Glassdoor Est.)",
+"salary_min": 37000,
+"salary_max": 50000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342846108",
+"easy_apply": false,
+"fit_score": 55,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 12,
+"max": 20,
+"note": "Operations analytics with heavy coding"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 6,
+"max": 25,
+"note": "Strong Python and strong SQL essential; you have neither at that level (coding_essential gate: capped at 55)"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Minimum 1 year in analytics or operations"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Consumer credit fintech: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; Lendable Operations Ltd is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, London hybrid"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "maybe",
+"verdict": "An operations analytics role at a fintech that makes strong Python and SQL essential and tests them in a take-home exercise. Your skills limits rule this out for now. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Analysed operational workflows and root causes at GDP Foundation",
+"Freelance analysis presented to non-technical clients"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Strong Python and strong SQL are essential, plus a SQL/Python take-home test",
+"Data science basics (classification, model evaluation) expected"
+],
+"jd_summary": "Operations Analyst at Zable (Lendable), London hybrid, 3 days in office. Reporting baselines for new products (incl. US), workflow analysis, automation proofs of concept with Python, APIs and LLMs. Essential: strong Python and SQL, 1+ year in analytics. Interview includes a SQL/Python take-home.",
+"jd_full": "Operations Analyst (Operations Analytics team), Zable, London\n• Build reporting baselines and dashboards for new and growing products, incl. US expansion\n• Analyse operational workflows to find bottlenecks\n• Use Python and SQL to investigate performance, cost-to-serve and outcomes\n• Build proof-of-concept automations with Python, APIs and LLMs\n• Support QA, disputes, AML, fraud, customer support and workforce planning analysis\nWhat we're looking for\n• Minimum 1 year in analytics, data, operations or a technical role\n• Strong Python skills are essential\n• Strong SQL skills\n• Basic statistics and data science principles\n• Strong communication with senior stakeholders\nInterview: intro call, take-home exercise (SQL, Python), onsite, team interviews. Hybrid: 3 days in office.",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Lendable Operations Ltd",
+"town": "London",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342779096",
+"source": "glassdoor",
+"title": "Operations Commercial Analyst",
+"company": "RS Group (RS Integrated Supply)",
+"location": "Warrington or Corby",
+"salary": "£30k - £44k (Glassdoor Est.)",
+"salary_min": 30000,
+"salary_max": 44000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342779096",
+"easy_apply": false,
+"fit_score": 55,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 12,
+"max": 20,
+"note": "BI and reporting lead-type role"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 16,
+"max": 25,
+"note": "Power BI shown; deep DAX, SQL, VBA, QlikView not (coding_essential gate: capped at 55)"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 11,
+"max": 15,
+"note": "Not stated, but the role shapes BI strategy"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 8,
+"max": 10,
+"note": "None stated"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Industrial supply: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Permanent; RS Group plc is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, Warrington or Corby"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "maybe",
+"verdict": "A BI analyst role that expects deep DAX, Power Query, SQL and VBA (Python ideally) and to set BI standards across operations. Your Power BI work helps but the coding depth is beyond your skill limits. Right to work: fine; permanent role at a licensed sponsor.",
+"match_reasons": [
+"Power BI dashboards and Power Query",
+"KPI design and presenting data to non-technical audiences"
+],
+"gaps": [
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Needs a move: check relocation costs against the salary",
+"Deep DAX, SQL and VBA knowledge required; Python ideally",
+"QlikView and ETL oversight expected"
+],
+"jd_summary": "Operations Commercial Analyst at RS Integrated Supply, Warrington or Corby. Build client and operational dashboards, oversee ETL and reporting infrastructure, standardise reporting. Wants deep DAX/Power Query, SQL, VBA (ideally Python), QlikView, Power BI.",
+"jd_full": "Operations Commercial Analyst, RS Integrated Supply (Warrington WA3 or Corby NN17)\n• Turn client data into insight and visual stories\n• Deliver automated operational dashboards and reports\n• Use best coding practice for reproducible work\n• Write technical documentation for new client reporting\n• Upskill operations teams on reporting and BI tools\n• Standardise reporting; reduce client custom reporting\n• Oversee ETL processes and reporting infrastructure\nWhat you need\n• Deep knowledge of DAX/Power Query, SQL, VBA, ideally Python\n• Business acumen across supply chain and operations\n• QlikView and Power BI\n• Analytical, problem-solving mindset\n• Data management principles; commercial acumen",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "RS Group Plc",
+"town": "Corby",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010343272598",
+"source": "glassdoor",
+"title": "Business Analyst, UK and Ireland",
+"company": "BeOne Medicines",
+"location": "Remote (UK)",
+"salary": "£65k - £82k (Employer provided)",
+"salary_min": 65000,
+"salary_max": 82000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343272598",
+"easy_apply": false,
+"fit_score": 30,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 12,
+"max": 20,
+"note": "Commercial business planning and forecasting analyst in pharma"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 12,
+"max": 25,
+"note": "Excel, Power BI, KPI tracking shown; forecasting tools and pharma market not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 0,
+"max": 15,
+"note": "At least 5 years of pharmaceutical industry experience (experience_5y gate: capped at 30)"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 10,
+"max": 10,
+"note": "Degree required: met"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 0,
+"max": 10,
+"note": "Pharma experience required"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 3,
+"max": 10,
+"note": "Permanent; BeOne is licensed only on a Global Business Mobility route"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Permanent, remote UK"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "skip",
+"verdict": "A senior commercial analyst post needing 5+ years in pharma and haematology/oncology market knowledge. Not realistic now. Right to work: permanent role at an employer without a Skilled Worker licence, so a time-limited visa may count against you.",
+"match_reasons": [
+"KPI tracking and dashboards",
+"Market research and insight for decisions"
+],
+"gaps": [
+"Permanent role at an employer that isn't a licensed sponsor: lower chance with a time-limited visa",
+"Permanent role: you'd leave in January 2028 unless they sponsor you; answer honestly if asked",
+"Fully remote: check you'd be employed in the UK, so it counts as UK experience",
+"5+ years of pharmaceutical industry experience required"
+],
+"jd_summary": "Business Analyst UK & Ireland at BeOne Medicines (oncology), remote UK, £65.4-81.8k. Demand planning, forecasting, KPI tracking and insight for haematology and solid tumour franchises. Requires 5+ years pharma experience.",
+"jd_full": "Business Analyst UK and Ireland, BeOne Medicines (remote UK, ~10% travel, £65,400-£81,800)\nReporting to the UK&I Finance Director; supports business planning and analytics: demand planning, forecasting, monthly reporting, insight from dashboards and market research.\n• Collate insights from internal and external data sources\n• KPI tracking and analysis\n• Support long range plan, annual operating plan and quarterly forecasts\n• Partner with Commercial, Medical Affairs and Market Access\nQualifications\n• Degree in Science, Accounting, Finance or Business\n• Minimum 5 years pharmaceutical industry experience; UK marketplace experience\n• Advanced Excel; Power BI; forecasting tools; AI-driven analytics",
+"sponsor_register": "licensed_other_route",
+"sponsor_match": {
+"name": "Beone Medicines UK Ltd",
+"town": "London",
+"rating": "Worker (A rating)",
+"route": "Global Business Mobility: Senior or Specialist Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010343284596",
+"source": "glassdoor",
+"title": "Portfolio Analyst (FTC)",
+"company": "PRS for Music",
+"location": "London, England",
+"salary": "£35k - £54k (Glassdoor Est.)",
+"salary_min": 35000,
+"salary_max": 54000,
+"posted_age": "Found on Glassdoor search (last 24h)",
+"first_seen": "2026-12-03",
+"email_date": "",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343284596",
+"easy_apply": false,
+"fit_score": 30,
+"score_breakdown": [
+{
+"key": "role_match",
+"label": "Role match",
+"score": 20,
+"max": 20,
+"note": "PMO / portfolio analyst: target family"
+},
+{
+"key": "skills",
+"label": "Skills & tools",
+"score": 6,
+"max": 25,
+"note": "Jira and MS Office shown; RAID registers, PPM tools, ServiceNow, PMO standards not"
+},
+{
+"key": "experience",
+"label": "Experience level",
+"score": 0,
+"max": 15,
+"note": "At least 5 years as a PMO Analyst; mentors other analysts (experience_5y gate: capped at 30)"
+},
+{
+"key": "qualifications",
+"label": "Qualifications",
+"score": 2,
+"max": 10,
+"note": "MoP, MSP or PRINCE2 expected"
+},
+{
+"key": "domain",
+"label": "Industry fit",
+"score": 3,
+"max": 10,
+"note": "Music rights: no link"
+},
+{
+"key": "visa",
+"label": "Right to work & sponsor",
+"score": 8,
+"max": 10,
+"note": "Contract length not stated; PRS for Music is a licensed sponsor"
+},
+{
+"key": "practical",
+"label": "Location & terms",
+"score": 3,
+"max": 5,
+"note": "Fixed-term, length not stated"
+},
+{
+"key": "odds",
+"label": "Chance of hearing back",
+"score": 5,
+"max": 5,
+"note": "Posted in the last day"
+}
+],
+"confidence": "high",
+"recommendation": "skip",
+"verdict": "A senior PMO portfolio analyst role needing 5+ years' PMO experience, PRINCE2/MSP and RAID and benefits register ownership, which your CV can't claim. Right to work: fine for a fixed-term contract at a licensed sponsor, but the experience bar rules it out.",
+"match_reasons": [
+"Jira and an understanding of Waterfall, Agile and hybrid delivery controls"
+],
+"gaps": [
+"At least 5 years as a PMO Analyst required",
+"PRINCE2 / MSP / MoP qualifications expected",
+"Formal RAID and benefits registers are on your 'not to be claimed' list"
+],
+"jd_summary": "Portfolio Analyst (FTC) in PRS for Music's Enterprise PMO, London. Portfolio RAIDDA and benefits registers, PPM dashboards, governance board packs, assurance of business cases, lessons learned, mentoring PMO analysts. Needs 5+ years PMO experience and MSP/PRINCE2.",
+"jd_full": "Portfolio Analyst (FTC), PRS for Music Enterprise PMO, London\n• Manage the Portfolio RAIDDA and Benefits Register\n• Portfolio dashboards and reports in the PPM tool\n• Challenge RAG status with programme and project managers\n• Run Portfolio Board and Change Investment Committee meetings (packs, agendas, actions, minutes)\n• Assure business cases, exception and closure reports\n• Own the lessons learned process\n• Mentor a small group of PMO Analysts\nExperience\n• At least 5 years as a PMO Analyst\n• Portfolio-level experience; PMO standards\n• MoP, MSP and PRINCE2\n• Jira, ServiceNow, PPM tool administration\n• Waterfall and Agile/Scrum",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "PRS for Music Limited",
+"town": "London",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "silent",
+"salary_check": "range_crosses_general",
+"recruiter": false,
+"decision": "pending",
+"decided_at": "",
+"status": "new",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
 },
 {
 "id": "gd-1010342803368",
@@ -512,6 +3189,185 @@
 "notes": "",
 "profile_basis": "master",
 "updated_at": "2026-12-03T08:25:48+00:00"
+},
+{
+"id": "gd-1010343668246",
+"source": "glassdoor",
+"title": "Commercial Analyst (advert: Commercial Assistant)",
+"company": "Ipsum Utilities",
+"location": "Chorley, England",
+"salary": "£49k - £77k (Glassdoor Est.)",
+"salary_min": 49000,
+"salary_max": 77000,
+"posted_age": "Just posted",
+"first_seen": "2026-12-03",
+"email_date": "2026-12-03T12:52:55Z",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010343668246",
+"easy_apply": false,
+"fit_score": null,
+"score_breakdown": [],
+"confidence": "",
+"recommendation": "skip",
+"verdict": "Outside your target roles: the advert is a Commercial Assistant role in quantity surveying / commercial management for infrastructure projects.",
+"match_reasons": [],
+"gaps": [],
+"jd_summary": "",
+"jd_full": "",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Ipsum Utilities Limited",
+"town": "Chorley",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "skipped",
+"decided_at": "",
+"status": "skipped",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010341280465",
+"source": "glassdoor",
+"title": "Test Analyst",
+"company": "Local Pensions Partnership",
+"location": "Preston (hybrid or remote)",
+"salary": "£36k - £46k (Employer Est.)",
+"salary_min": 36000,
+"salary_max": 46000,
+"posted_age": "2d",
+"first_seen": "2026-12-03",
+"email_date": "2026-12-03T12:52:55Z",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010341280465",
+"easy_apply": false,
+"fit_score": null,
+"score_breakdown": [],
+"confidence": "",
+"recommendation": "skip",
+"verdict": "Outside your target roles: software test analyst track needing 3+ years' testing experience and ISTQB certification.",
+"match_reasons": [],
+"gaps": [],
+"jd_summary": "",
+"jd_full": "",
+"sponsor_register": "possible",
+"sponsor_match": {
+"name": "Local Pensions Partnership Investments Ltd",
+"town": "London",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "",
+"salary_check": "range_crosses_general",
+"recruiter": false,
+"decision": "skipped",
+"decided_at": "",
+"status": "skipped",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010342493752",
+"source": "glassdoor",
+"title": "Domain Requirements Manager",
+"company": "AWE",
+"location": "Reading, England",
+"salary": "£50k (Employer Est.)",
+"salary_min": 50000,
+"salary_max": 50000,
+"posted_age": "Just posted",
+"first_seen": "2026-12-03",
+"email_date": "2026-12-03T08:35:18Z",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010342493752",
+"easy_apply": false,
+"fit_score": null,
+"score_breakdown": [],
+"confidence": "",
+"recommendation": "skip",
+"verdict": "Outside your target roles: manager-level role at a defence employer that needs security clearance.",
+"match_reasons": [],
+"gaps": [],
+"jd_summary": "",
+"jd_full": "",
+"sponsor_register": "not_found",
+"sponsor_match": "",
+"jd_sponsorship": "",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "skipped",
+"decided_at": "",
+"status": "skipped",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
+},
+{
+"id": "gd-1010339535478",
+"source": "glassdoor",
+"title": "Data Strategy Technical Development Lead - Senior Vice President",
+"company": "Citi",
+"location": "Belfast, Northern Ireland",
+"salary": "£43k - £56k (Glassdoor Est.)",
+"salary_min": 43000,
+"salary_max": 56000,
+"posted_age": "2d",
+"first_seen": "2026-12-03",
+"email_date": "2026-12-03T08:35:18Z",
+"url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010339535478",
+"easy_apply": false,
+"fit_score": null,
+"score_breakdown": [],
+"confidence": "",
+"recommendation": "skip",
+"verdict": "Outside your target roles: senior vice president technical lead role.",
+"match_reasons": [],
+"gaps": [],
+"jd_summary": "",
+"jd_full": "",
+"sponsor_register": "licensed",
+"sponsor_match": {
+"name": "Citi Group",
+"town": "London",
+"rating": "Worker (A rating)",
+"route": "Skilled Worker"
+},
+"jd_sponsorship": "",
+"salary_check": "meets_general",
+"recruiter": false,
+"decision": "skipped",
+"decided_at": "",
+"status": "skipped",
+"cv_file": "",
+"cv_url": "",
+"cv_emailed_at": "",
+"applied_at": "",
+"status_updated_at": "2026-12-03T13:31:21+00:00",
+"last_email": "",
+"notes": "",
+"profile_basis": "master",
+"updated_at": "2026-12-03T13:31:21+00:00"
 },
 {
 "id": "gd-1010341420959",
@@ -66055,16 +68911,16 @@
 "recruiter": false,
 "decision": "pending",
 "decided_at": "",
-"status": "applied",
+"status": "rejected",
 "cv_file": "",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "2026-11-12T23:02:37+00:00",
-"status_updated_at": "2026-11-12T23:02:37+00:00",
-"last_email": "",
+"status_updated_at": "2026-12-03T13:31:22+00:00",
+"last_email": "Rejection (3 Dec)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-11-12T23:02:37+00:00"
+"updated_at": "2026-12-03T13:31:22+00:00"
 },
 {
 "id": "gd-1010321343273",
