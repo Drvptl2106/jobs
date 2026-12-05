@@ -21593,7 +21593,7 @@
 "score_breakdown": [],
 "confidence": "",
 "recommendation": "",
-"verdict": "Applied outside Job Desk. Closed: role needs SC clearance (5 years UK residence).",
+"verdict": "Applied outside Job Desk. Lever flagged SC clearance on 29 Nov, then a rejection email on 2 Dec.",
 "match_reasons": [],
 "gaps": [],
 "jd_summary": "",
@@ -21611,10 +21611,10 @@
 "cv_emailed_at": "",
 "applied_at": "2026-11-29",
 "status_updated_at": "2026-12-02T13:22:57+00:00",
-"last_email": "Rejected after interview (2 Dec)",
+"last_email": "Rejected (2 Dec). Not an interview. Earlier automatic SC clearance note (29 Nov)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-12-02T13:22:57+00:00"
+"updated_at": "2026-12-05T13:37:39+00:00"
 },
 {
 "id": "gd-1010335641416",
@@ -57820,7 +57820,7 @@
 "score_breakdown": [],
 "confidence": "",
 "recommendation": "",
-"verdict": "Applied outside Job Desk.",
+"verdict": "Duplicate: same application as Jimmy Choo Interim Planning Analyst (Capri Holdings Workday).",
 "match_reasons": [],
 "gaps": [],
 "jd_summary": "",
@@ -57832,16 +57832,16 @@
 "recruiter": false,
 "decision": "approved",
 "decided_at": "",
-"status": "rejected",
+"status": "skipped",
 "cv_file": "",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "",
-"status_updated_at": "2026-11-22T13:23:14+00:00",
+"status_updated_at": "2026-12-05T13:37:44+00:00",
 "last_email": "Rejection from Capri Holdings Workday (20 Nov)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-11-22T13:23:14+00:00"
+"updated_at": "2026-12-05T13:37:44+00:00"
 },
 {
 "id": "gd-1010331207108",
@@ -77574,10 +77574,10 @@
 "cv_emailed_at": "",
 "applied_at": "2026-11-14T22:40:42+00:00",
 "status_updated_at": "2026-11-22T02:20:41+00:00",
-"last_email": "Application received via Capri Holdings Workday (14 Nov)",
+"last_email": "Rejected via Capri Holdings Workday (20 Nov)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-11-22T02:20:41+00:00"
+"updated_at": "2026-12-05T13:37:39+00:00"
 },
 {
 "id": "wb-1421d348ac",
