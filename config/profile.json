@@ -82,7 +82,7 @@
       "new_entrant": 33400
     },
     "thresholds_source": "gov.uk/skilled-worker-visa (checked 2026-11-02)",
-    "right_to_work_until": "2028-01",
+    "right_to_work_until": "2028-01-15",
     "permanent_roles_prefer_sponsor": true
   },
   "scoring": {
@@ -198,5 +198,5 @@
     ],
     "watchlist_note": "Large employers with regular analyst hiring. Contracts fit any employer; for permanent roles licensed sponsors are preferred."
   },
-  "goal": "As of 29 Nov 2026 the owner wants ONLY fixed-term contracts (FTC, maternity cover, secondments, roughly 6-12 months) that end by January 2028, so his visa is never the issue. Skip permanent roles unless the owner asks. Day-rate/inside-IR35 contractor roles are NOT this: they need years of experience and a limited company, so skip them. Any employer is fine for a fixed-term contract; sponsorship is irrelevant. Goal: paid UK business analyst experience before the visa ends in January 2028."
+  "goal": "Updated 5 Dec 2026 by the owner. Right to work ends 15 January 2028. Search for (1) fixed-term contracts anywhere in the UK (FTC, maternity or career break cover, secondments, about 6 to 12 months) and (2) any analyst role in the North East (Newcastle, Gateshead, Sunderland, Durham, Teesside, Northumberland), permanent included. Permanent roles outside the North East: skip. Contracts that would run past 15 January 2028: keep them but flag them (ask about the start date). Day-rate/inside-IR35 contractor roles: skip. Goal: paid UK business analyst experience before the visa ends."
 }
