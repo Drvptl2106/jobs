@@ -7098,7 +7098,7 @@
 "decision": "approved",
 "decided_at": "",
 "status": "applied",
-"cv_file": "",
+"cv_file": "Applied outside Job Desk (no CV needed)",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "2026-12-05",
@@ -7106,7 +7106,7 @@
 "last_email": "",
 "notes": "",
 "profile_basis": "",
-"updated_at": "2026-12-05T14:18:43+00:00"
+"updated_at": "2026-12-05T14:35:32+00:00"
 },
 {
 "id": "mn-e0dbfa4f17",
@@ -7139,7 +7139,7 @@
 "decision": "approved",
 "decided_at": "",
 "status": "applied",
-"cv_file": "",
+"cv_file": "Applied outside Job Desk (no CV needed)",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "2026-11-30",
@@ -7147,7 +7147,7 @@
 "last_email": "",
 "notes": "",
 "profile_basis": "",
-"updated_at": "2026-12-05T14:18:43+00:00"
+"updated_at": "2026-12-05T14:35:32+00:00"
 },
 {
 "id": "gd-1010341869217",
@@ -21688,7 +21688,7 @@
 "decision": "approved",
 "decided_at": "",
 "status": "rejected",
-"cv_file": "",
+"cv_file": "Applied outside Job Desk (no CV needed)",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "2026-11-29",
@@ -21696,7 +21696,7 @@
 "last_email": "Rejected (2 Dec). Not an interview. Earlier automatic SC clearance note (29 Nov)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-12-05T13:37:39+00:00"
+"updated_at": "2026-12-05T14:35:32+00:00"
 },
 {
 "id": "gd-1010335641416",
@@ -57915,7 +57915,7 @@
 "decision": "approved",
 "decided_at": "",
 "status": "skipped",
-"cv_file": "",
+"cv_file": "Applied outside Job Desk (no CV needed)",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "",
@@ -57923,7 +57923,7 @@
 "last_email": "Rejection from Capri Holdings Workday (20 Nov)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-12-05T13:37:44+00:00"
+"updated_at": "2026-12-05T14:35:32+00:00"
 },
 {
 "id": "gd-1010331207108",
@@ -77261,7 +77261,7 @@
 "decision": "approved",
 "decided_at": "2026-11-13T21:57:06+00:00",
 "status": "applied",
-"cv_file": "",
+"cv_file": "Applied outside Job Desk (no CV needed)",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "2026-11-13T22:19:30+00:00",
@@ -77269,7 +77269,7 @@
 "last_email": "Indeed application submitted (13 Nov)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-11-14T08:25:47+00:00"
+"updated_at": "2026-12-05T14:35:32+00:00"
 },
 {
 "id": "gd-1010325824398",
@@ -80839,7 +80839,7 @@
 "decision": "approved",
 "decided_at": "",
 "status": "applied",
-"cv_file": "",
+"cv_file": "Applied outside Job Desk (no CV needed)",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "2026-11-12T12:43:41Z",
@@ -80847,7 +80847,7 @@
 "last_email": "Application received, under review (12 Nov)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-11-12T13:29:22+00:00"
+"updated_at": "2026-12-05T14:35:32+00:00"
 },
 {
 "id": "gd-1010322198350",
@@ -81485,7 +81485,7 @@
 "decision": "approved",
 "decided_at": "2026-11-11T09:52:26+00:00",
 "status": "rejected",
-"cv_file": "",
+"cv_file": "Applied outside Job Desk (no CV needed)",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "2026-11-11T22:30:47+00:00",
@@ -81493,7 +81493,7 @@
 "last_email": "Rejected (from owner's tracker)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-12-05T14:18:43+00:00"
+"updated_at": "2026-12-05T14:35:32+00:00"
 },
 {
 "id": "gd-1010321953951",
@@ -82582,7 +82582,7 @@
 "decision": "approved",
 "decided_at": "",
 "status": "applied",
-"cv_file": "",
+"cv_file": "Applied outside Job Desk (no CV needed)",
 "cv_url": "",
 "cv_emailed_at": "",
 "applied_at": "2026-11-11T22:00:22Z",
@@ -82590,7 +82590,7 @@
 "last_email": "Application received (11 Nov)",
 "notes": "",
 "profile_basis": "master",
-"updated_at": "2026-11-11T22:30:47+00:00"
+"updated_at": "2026-12-05T14:35:32+00:00"
 },
 {
 "id": "gd-1010321217312",
